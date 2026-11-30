@@ -1,0 +1,850 @@
+
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Крафторія — Автентичні українські крафтові сири та вина</title>
+    <meta name="description" content="Інтернет-магазин автентичних крафтових сирів та вин від сімейних ферм України. Натуральні коров'ячі, козячі та овечі сири, дегустаційні набори та подарунки.">
+    <link rel="canonical" href="[suspicious link removed]">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Крафторія — Крафтові сири та вина України">
+    <meta property="og:description" content="Смак українських традицій: крафтові сири ручної роботи та вишукані локальні вина.">
+    <meta property="og:image" content="kraftoria_logo.png">
+    <meta property="og:url" content="[suspicious link removed]">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Крафторія — Крафтові сири та вина">
+    <meta name="twitter:description" content="Натуральні крафтові сири та вина від кращих виробників України.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+<!-- CDN-стилі плагінів Swiper 11 та Fancybox 5 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" >
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" >
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            primary: '#4A0E4E',
+                            accent: '#FF6B35',
+                            dark: '#2A082E',
+                            border: '#E2E8F0',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Schema.org JSON-LD Microdata -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Крафторія",
+      "image": "kraftoria_logo.png",
+      "description": "Магазин українських автентичних крафтових сирів та вин.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Львів",
+        "addressCountry": "UA"
+      },
+      "priceRange": "$$"
+    }
+    </script>
+</head>
+<body class="font-body text-stone-800 bg-stone-50 antialiased min-h-screen flex flex-col">
+
+    <!-- Skip to Main Content Link (Accessibility WCAG 2.4.1) -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-brand-primary text-white px-4 py-2.5 rounded-xl z-50 focus:outline-none focus:ring-4 focus:ring-amber-500 font-semibold shadow-lg">
+        Перейти до основного вмісту
+    </a>
+
+    <!-- ========================================== -->
+    <!-- 1. ШАПКА САЙТУ (З ЛОГОТИПОМ "КРАФТОРІЯ")   -->
+    <!-- ========================================== -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- Логотип компанії -->
+            <a href="#" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-xl p-1">
+                <img src="kraftoria_logo.png" alt="Логотип КРАФТОРІЯ" width="160" height="48" class="h-10 sm:h-12 w-auto object-contain">
+                <span class="text-2xl font-black font-heading text-brand-primary tracking-tight hidden sm:inline">КРАФТОРІЯ</span>
+                <span class="text-xs bg-amber-100 text-amber-800 font-semibold px-2.5 py-0.5 rounded-full border border-amber-200 hidden lg:inline-flex" aria-hidden="true">
+                    <span aria-hidden="true">🧀</span> 100% Крафт
+                </span>
+            </a>
+
+            <!-- Меню навігації -->
+            <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-semibold text-stone-700">
+                <a href="#bestsellers" class="hover:text-amber-700 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-md px-1">Дегустаційні сети</a>
+                <a href="#video" class="hover:text-amber-700 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-md px-1">Про виробництво</a>
+                <a href="#about" class="hover:text-amber-700 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-md px-1">Свято Сиру і Вина</a>
+                <a href="#map" class="hover:text-amber-700 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-md px-1">Карта локації</a>
+                <a href="#contacts" class="hover:text-amber-700 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-md px-1">Замовлення</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="#contacts" class="min-h-[44px] px-5 py-2.5 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm rounded-xl shadow-sm transition focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-500/40 flex items-center justify-center">
+                    Замовити сет
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main id="main-content" class="flex-grow">
+        
+ 
+<!-- ========================================== -->
+<!-- HERO SECTION (ВИПРАВЛЕНИЙ GIF/WEBP ФОН)    -->
+<!-- ========================================== -->
+<section class="relative bg-stone-950 text-white py-20 sm:py-32 border-b border-stone-800 overflow-hidden">
+    
+    <!-- Фонова анімація (kraftoria_hero_animated.gif або kraftoria_hero_animated.webp) -->
+    <img 
+        src="kraftoria_hero_animated (2).gif" 
+        alt="" 
+        aria-hidden="true" 
+        class="absolute inset-0 w-full h-full object-cover z-0 opacity-70 scale-105"
+    >
+    
+    <!-- М'який напівпрозорий оверлей для чіткості тексту -->
+    <div class="absolute inset-0 bg-gradient-to-r from-stone-950/80 via-stone-950/50 to-stone-950/30 z-10" aria-hidden="true"></div>
+
+    <!-- Контент -->
+    <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="text-left space-y-6">
+            <div class="inline-flex items-center gap-2 bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-semibold px-3.5 py-1.5 rounded-full backdrop-blur-sm">
+                <span aria-hidden="true">🌿</span> Традиційне карпатське сироваріння
+            </div>
+            
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold font-heading text-white leading-tight">
+    Автентичні <br>
+    <span id="typed-text" class="text-amber-500"></span>
+</h1>
+
+            <p class="text-lg text-stone-200 leading-relaxed max-w-xl drop-shadow">
+                Натуральні сири з коров'ячого, овечого та козячого молока, витримані в природних погребах за давніми рецептами. Дегустаційні набори прямо з сімейних ферм Карпат.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                <a href="#bestsellers" class="min-h-[48px] px-8 py-3.5 bg-amber-600 hover:bg-amber-700 text-white font-bold text-base rounded-xl shadow-lg transition-all focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-500/40 flex items-center justify-center gap-2">
+                    Обрати дегустаційний сет
+                </a>
+                <a href="#about" class="min-h-[48px] px-8 py-3.5 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-base rounded-xl backdrop-blur-sm transition focus:outline-none focus-visible:ring-4 focus-visible:ring-white/30 flex items-center justify-center">
+                    Дізнатися більше
+                </a>
+            </div>
+        </div>
+
+        <!-- Головне фото сету -->
+        
+    </div>
+</section>
+
+
+        <!-- ========================================== -->
+        <!-- 3. ПОВНИЙ КАТАЛОГ ДЕГУСТАЦІЙНИХ НАБОРІВ   -->
+        <!-- ========================================== -->
+        <section id="bestsellers" class="py-16 sm:py-24 bg-white border-b border-stone-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-12">
+                <div>
+                    <h2 class="text-3xl sm:text-4xl font-bold font-heading text-stone-900">
+                        <span aria-hidden="true">🧀</span> Авторські дегустаційні сети
+                    </h2>
+                    <p class="mt-3 text-stone-600 max-w-2xl mx-auto">
+                        Повноцінні набори автентичних сирів, соусів, крафтових вин та карпатського меду у зручній вакуумній упаковці з охолодженням.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+                    
+                    <!-- Сет 1 -->
+                    <article class="bg-stone-50 border border-stone-200 rounded-2xl p-6 flex flex-col justify-between hover:shadow-md transition">
+                        <div class="space-y-4">
+                            <img src="set_karpat_charakter.png" alt="Сет Карпатський Характер" width="400" height="300" loading="lazy" class="w-full h-48 object-cover rounded-xl border border-stone-200">
+                            <h3 class="text-xl font-bold font-heading text-stone-900">Сет «Карпатський Характер»</h3>
+                            <p class="text-sm text-stone-600">Витримані овечі та коров'ячі сири за традиційними гуцульськими рецептами з карпатським медом.</p>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between pt-4 border-t border-stone-200">
+                            <span class="text-2xl font-bold text-stone-900">850 грн</span>
+                            <a href="#contacts" aria-label="Замовити дегустаційний сет Карпатський Характер" class="min-h-[44px] px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm rounded-xl transition flex items-center justify-center">
+                                Замовити
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Сет 2 -->
+                    <article class="bg-stone-50 border border-stone-200 rounded-2xl p-6 flex flex-col justify-between hover:shadow-md transition">
+                        <div class="space-y-4">
+                            <img src="set_barvy_lyta.png" alt="Сет Барви Літа" width="400" height="300" loading="lazy" class="w-full h-48 object-cover rounded-xl border border-stone-200">
+                            <h3 class="text-xl font-bold font-heading text-stone-900">Сет «Барви Літа»</h3>
+                            <p class="text-sm text-stone-600">Ніжні козячі сири з духмяними травами, ягідним конфітюром та пляшкою локального крафтового вина.</p>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between pt-4 border-t border-stone-200">
+                            <span class="text-2xl font-bold text-stone-900">1 120 грн</span>
+                            <a href="#contacts" aria-label="Замовити дегустаційний сет Барви Літа" class="min-h-[44px] px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm rounded-xl transition flex items-center justify-center">
+                                Замовити
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Сет 3 -->
+                    <article class="bg-stone-50 border border-stone-200 rounded-2xl p-6 flex flex-col justify-between hover:shadow-md transition">
+                        <div class="space-y-4">
+                            <div class="w-full h-48 bg-amber-100/70 rounded-xl flex items-center justify-center text-4xl border border-amber-200" aria-hidden="true">🍷</div>
+                            <h3 class="text-xl font-bold font-heading text-stone-900">Сет «Палітра Смаків»</h3>
+                            <p class="text-sm text-stone-600">Великий дегустаційний бокс: 5 видів сиру (включаючи буйволину бринзу) та м'ясні крафтові делікатеси.</p>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between pt-4 border-t border-stone-200">
+                            <span class="text-2xl font-bold text-stone-900">1 450 грн</span>
+                            <a href="#contacts" aria-label="Замовити дегустаційний сет Палітра Смаків" class="min-h-[44px] px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm rounded-xl transition flex items-center justify-center">
+                                Замовити
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Сет 4 -->
+                    <article class="bg-stone-50 border border-stone-200 rounded-2xl p-6 flex flex-col justify-between hover:shadow-md transition">
+                        <div class="space-y-4">
+                            <div class="w-full h-48 bg-amber-100/70 rounded-xl flex items-center justify-center text-4xl border border-amber-200" aria-hidden="true">🏔️</div>
+                            <h3 class="text-xl font-bold font-heading text-stone-900">Сет «Гуцульська Традиція»</h3>
+                            <p class="text-sm text-stone-600">Автентична копчена бринза, будз та вурда прямо з полонини з екологічною дошкою для нарізання.</p>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between pt-4 border-t border-stone-200">
+                            <span class="text-2xl font-bold text-stone-900">980 грн</span>
+                            <a href="#contacts" aria-label="Замовити дегустаційний сет Гуцульська Традиція" class="min-h-[44px] px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm rounded-xl transition flex items-center justify-center">
+                                Замовити
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Сет 5 -->
+                    <article class="bg-stone-50 border border-stone-200 rounded-2xl p-6 flex flex-col justify-between hover:shadow-md transition">
+                        <div class="space-y-4">
+                            <div class="w-full h-48 bg-amber-100/70 rounded-xl flex items-center justify-center text-4xl border border-amber-200" aria-hidden="true">🍇</div>
+                            <h3 class="text-xl font-bold font-heading text-stone-900">Сет «Крафтове Вино та Сир»</h3>
+                            <p class="text-sm text-stone-600">Поєднання українського вина «Одеський Чорний» із витриманим сиром типу Гауда та горіховим асорті.</p>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between pt-4 border-t border-stone-200">
+                            <span class="text-2xl font-bold text-stone-900">1 350 грн</span>
+                            <a href="#contacts" aria-label="Замовити сет Крафтове Вино та Сир" class="min-h-[44px] px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm rounded-xl transition flex items-center justify-center">
+                                Замовити
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Сет 6 -->
+                    <article class="bg-stone-50 border border-stone-200 rounded-2xl p-6 flex flex-col justify-between hover:shadow-md transition">
+                        <div class="space-y-4">
+                            <div class="w-full h-48 bg-amber-100/70 rounded-xl flex items-center justify-center text-4xl border border-amber-200" aria-hidden="true">🎁</div>
+                            <h3 class="text-xl font-bold font-heading text-stone-900">Бокс «Крафторія Преміум»</h3>
+                            <p class="text-sm text-stone-600">Святковий дерев'яний пенал з ексклюзивними колекційними сирами та авторським соусом від шеф-кухаря.</p>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between pt-4 border-t border-stone-200">
+                            <span class="text-2xl font-bold text-stone-900">1 890 грн</span>
+                            <a href="#contacts" aria-label="Замовити подарунковий бокс Крафторія Преміум" class="min-h-[44px] px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm rounded-xl transition flex items-center justify-center">
+                                Замовити
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 4. СЕКЦІЯ З YOUTUBE-ВІДЕО                  -->
+        <!-- ========================================== -->
+        <section id="video" class="py-16 sm:py-24 bg-stone-900 text-white border-b border-stone-800">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
+                <div>
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Процес виготовлення</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold font-heading mt-2">
+                        <span aria-hidden="true">🎬</span> Секрети українського крафту
+                    </h2>
+                    <p class="mt-3 text-stone-400 max-w-xl mx-auto">
+                        Подивіться, як на сімейних фермах Карпат створюється справжній сир ручної роботи та дозрівають крафтові вина.
+                    </p>
+                </div>
+
+                <!-- Responsive YouTube Embed Container -->
+                <div class="relative w-full aspect-video rounded-3xl overflow-hidden shadow-2xl border border-stone-700 bg-stone-800">
+                    <iframe 
+                        class="absolute top-0 left-0 w-full h-full"
+                        src="https://www.youtube.com/embed/fk0gOSqiQ9E&t=1s" 
+                        title="Процес виготовлення крафтового сиру та вина в Україні" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen
+                        loading="lazy"
+                    ></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 5. АНОНС ФЕСТИВАЛЮ У ЛЬВОВІ                -->
+        <!-- ========================================== -->
+        <section id="about" class="py-16 sm:py-24 bg-gradient-to-br from-stone-900 to-brand-dark text-white border-b border-stone-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Анонс події 2026</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold font-heading">
+                        <span aria-hidden="true">🍷</span> Свято Сиру і Вина у Львові 2026
+                    </h2>
+                    <p class="text-stone-300 leading-relaxed">
+                        З 25 по 27 вересня 2026 року у Львівському Палаці Мистецтв відбудеться щорічне свято гастрономії. Понад 100 учасників, дегустаційні мілі, ярмарок крафту та підтримка ветеранських виноробних проєктів («Ветеранське Вино»).
+                    </p>
+                </div>
+                <div class="bg-stone-800/80 backdrop-blur p-8 rounded-3xl border border-stone-700 space-y-4">
+                    <h3 class="text-xl font-bold text-amber-400">Інформація для відвідувачів:</h3>
+                    <ul class="space-y-3 text-stone-300 text-sm">
+                        <li class="flex items-start gap-2">📍 <span><strong>Локація:</strong> м. Львів, вул. Коперника, 17 (Палац Мистецтв)</span></li>
+                        <li class="flex items-start gap-2">📅 <span><strong>Дати:</strong> 25–27 вересня 2026 року</span></li>
+                        <li class="flex items-start gap-2">🎟️ <span><strong>Вхід:</strong> Безготівкова оплата, наявність облаштованого укриття</span></li>
+                        <li class="flex items-start gap-2">🤝 <span><strong>Благодійність:</strong> Збори на ЗСУ та соціальна реабілітація ветеранів</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        
+      
+<!-- ========================================== -->
+<!-- ГАЛЕРЕЯ ІНТЕР'ЄРУ (CSS GRID + FANCYBOX 5)  -->
+<!-- ========================================== -->
+<section id="gallery" class="py-12 sm:py-16 bg-stone-50 border-b border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Заголовок галереї -->
+        <div class="text-center max-w-2xl mx-auto mb-10 space-y-2">
+            <span class="text-xs font-bold text-amber-700 uppercase tracking-widest bg-amber-100 px-3 py-1 rounded-full border border-amber-200">
+                Затишна атмосфера
+            </span>
+            <h2 class="text-3xl font-extrabold font-heading text-stone-900">
+                Інтер'єр нашої дегустаційної зали
+            </h2>
+            <p class="text-stone-600 text-sm sm:text-base">
+                Пориньте у теплу атмосферу карпатського затишку та авторського дизайну.
+            </p>
+        </div>
+
+        <!-- Адаптивна сітка CSS Grid (1 колонка на мобільних, 2 на планшетах, 3 на десктопах) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Картинка 1 -->
+            <a 
+                href="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1600&q=80" 
+                data-fancybox="coffee-gallery" 
+                data-caption="Головний дегустаційний зал з елементами натурального дерева та теплого освітлення."
+                class="group relative overflow-hidden rounded-2xl shadow-sm border border-stone-200 aspect-[4/3] block focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-500"
+            >
+                <img 
+                    src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" 
+                    alt="Інтер'єр головного дегустаційного залу" 
+                    loading="lazy"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                >
+                <!-- Оверлей при наведенні -->
+                <div class="absolute inset-0 bg-stone-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                    <span class="bg-amber-600/90 text-white text-xs font-semibold px-4 py-2 rounded-xl backdrop-blur-sm transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                        🔍 Збільшити
+                    </span>
+                </div>
+            </a>
+
+            <!-- Картинка 2 -->
+            <a 
+                href="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1600&q=80" 
+                data-fancybox="coffee-gallery" 
+                data-caption="Винний погріб та виставочна зона авторських крафтових вин України."
+                class="group relative overflow-hidden rounded-2xl shadow-sm border border-stone-200 aspect-[4/3] block focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-500"
+            >
+                <img 
+                    src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80" 
+                    alt="Винний погріб та стелажі з вином" 
+                    loading="lazy"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                >
+                <div class="absolute inset-0 bg-stone-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                    <span class="bg-amber-600/90 text-white text-xs font-semibold px-4 py-2 rounded-xl backdrop-blur-sm transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                        🔍 Збільшити
+                    </span>
+                </div>
+            </a>
+
+            <!-- Картинка 3 -->
+            <a 
+                href="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80" 
+                data-fancybox="coffee-gallery" 
+                data-caption="Затишний куточок для камерних дегустацій сирних сетів."
+                class="group relative overflow-hidden rounded-2xl shadow-sm border border-stone-200 aspect-[4/3] block focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-500 sm:col-span-2 lg:col-span-1"
+            >
+                <img 
+                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" 
+                    alt="Камерна зона для дегустацій" 
+                    loading="lazy"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                >
+                <div class="absolute inset-0 bg-stone-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                    <span class="bg-amber-600/90 text-white text-xs font-semibold px-4 py-2 rounded-xl backdrop-blur-sm transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                        🔍 Збільшити
+                    </span>
+                </div>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+        
+        <!-- ========================================== -->
+        <!-- 6. ІНТЕРАКТИВНА GOOGLE КАРТА               -->
+        <!-- ========================================== -->
+        <section id="map" class="py-16 sm:py-24 bg-white border-b border-stone-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
+                <div>
+                    <h2 class="text-3xl sm:text-4xl font-bold font-heading text-stone-900">
+                        <span aria-hidden="true">📍</span> Локація фестивалю та шоуруму
+                    </h2>
+                    <p class="mt-2 text-stone-600 max-w-xl mx-auto">
+                        Чекаємо вас у Львові за адресою: <strong>вулиця Коперника, 17 (Львівський Палац Мистецтв)</strong>.
+                    </p>
+                </div>
+
+                <!-- Google Maps Responsive Frame -->
+                <div class="w-full h-96 sm:h-[450px] rounded-3xl overflow-hidden shadow-md border border-stone-200">
+                    <iframe 
+                        title="Карта розташування Львівського Палацу Мистецтв"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6325.11337260799!2d24.02082040447131!3d49.83631768758226!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473add6fcf5f425b%3A0xccdedeecfc37df9e!2z0JvRjNCy0ZbQstGB0YzQutC40Lkg0J_QsNC70LDRhiDQnNC40YHRgtC10YbRgtCy!5e0!3m2!1suk!2sua!4v1795531854606!5m2!1suk!2sua" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></>" 
+                        class="w-full h-full border-0"
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                    ></iframe>
+                </div>
+            </div>
+        </section>
+
+       
+<!-- ========================================== -->
+<!-- СЕКЦІЯ ВІДГУКІВ (SWIPER V11 + TAILWIND CSS) -->
+<!-- ========================================== -->
+<section id="testimonials" class="py-16 sm:py-24 bg-stone-100/70 border-b border-stone-200 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        
+        <!-- Заголовок секції -->
+        <div class="max-w-2xl mx-auto space-y-3 mb-12">
+            <span class="text-xs font-bold text-amber-700 uppercase tracking-widest bg-amber-100 px-3 py-1 rounded-full border border-amber-200">
+                Враження гурманів
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-stone-900">
+                Що говорять про «Крафторію»
+            </h2>
+            <p class="text-stone-600 text-base">
+                Реальні відгуки поціновувачів українських крафтових сирів та авторських вин.
+            </p>
+        </div>
+
+        <!-- Контейнер слайдера -->
+        <div class="relative px-2 sm:px-6">
+            <div class="swiper reviews-swiper !pb-14">
+                <div class="swiper-wrapper">
+                    
+                    <!-- Слайд 1 -->
+                    <div class="swiper-slide h-auto">
+                        <article class="bg-white border border-stone-200 rounded-3xl p-6 sm:p-8 shadow-sm hover:shadow-md transition duration-300 flex flex-col justify-between h-full text-left">
+                            <div class="space-y-4">
+                                <div class="flex items-center gap-1 text-amber-500" aria-label="Оцінка: 5 з 5 зірок">
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                </div>
+                                <blockquote class="text-stone-700 text-sm sm:text-base leading-relaxed italic">
+                                    «Замовляла сет «Карпатський Характер» на сімейне свято. Витриманий овечий сир перевершив усі очікування! Упаковка з термоелементом зберегла все ідеально свіжим.»
+                                </blockquote>
+                            </div>
+                            <div class="flex items-center gap-4 pt-6 mt-6 border-t border-stone-100">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" 
+                                     alt="Аватар Олени Коваль" 
+                                     width="48" height="48" 
+                                     loading="lazy" 
+                                     class="w-12 h-12 rounded-full object-cover border-2 border-amber-500/20 shadow-sm">
+                                <div>
+                                    <h3 class="text-sm font-bold font-heading text-stone-900">Олена Коваль</h3>
+                                    <p class="text-xs text-stone-500">м. Львів</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Слайд 2 -->
+                    <div class="swiper-slide h-auto">
+                        <article class="bg-white border border-stone-200 rounded-3xl p-6 sm:p-8 shadow-sm hover:shadow-md transition duration-300 flex flex-col justify-between h-full text-left">
+                            <div class="space-y-4">
+                                <div class="flex items-center gap-1 text-amber-500" aria-label="Оцінка: 5 з 5 зірок">
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                </div>
+                                <blockquote class="text-stone-700 text-sm sm:text-base leading-relaxed italic">
+                                    «Неймовірна комбінація українського вина «Одеський Чорний» та терпкої буйволиної бринзи. Радий, що в Україні є крафтові виробники такого світового рівня!»
+                                </blockquote>
+                            </div>
+                            <div class="flex items-center gap-4 pt-6 mt-6 border-t border-stone-100">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" 
+                                     alt="Аватар Максима Мельника" 
+                                     width="48" height="48" 
+                                     loading="lazy" 
+                                     class="w-12 h-12 rounded-full object-cover border-2 border-amber-500/20 shadow-sm">
+                                <div>
+                                    <h3 class="text-sm font-bold font-heading text-stone-900">Максим Мельник</h3>
+                                    <p class="text-xs text-stone-500">м. Київ</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Слайд 3 -->
+                    <div class="swiper-slide h-auto">
+                        <article class="bg-white border border-stone-200 rounded-3xl p-6 sm:p-8 shadow-sm hover:shadow-md transition duration-300 flex flex-col justify-between h-full text-left">
+                            <div class="space-y-4">
+                                <div class="flex items-center gap-1 text-amber-500" aria-label="Оцінка: 5 з 5 зірок">
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                </div>
+                                <blockquote class="text-stone-700 text-sm sm:text-base leading-relaxed italic">
+                                    «Оформлювала подарунковий бокс «Крафторія Преміум» на подарунок партнерам. Дерев’яна упаковка та авторський соус створили справжнє фуд-шоу!»
+                                </blockquote>
+                            </div>
+                            <div class="flex items-center gap-4 pt-6 mt-6 border-t border-stone-100">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80" 
+                                     alt="Аватар Софії Шевченко" 
+                                     width="48" height="48" 
+                                     loading="lazy" 
+                                     class="w-12 h-12 rounded-full object-cover border-2 border-amber-500/20 shadow-sm">
+                                <div>
+                                    <h3 class="text-sm font-bold font-heading text-stone-900">Софія Шевченко</h3>
+                                    <p class="text-xs text-stone-500">м. Дніпро</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Слайд 4 -->
+                    <div class="swiper-slide h-auto">
+                        <article class="bg-white border border-stone-200 rounded-3xl p-6 sm:p-8 shadow-sm hover:shadow-md transition duration-300 flex flex-col justify-between h-full text-left">
+                            <div class="space-y-4">
+                                <div class="flex items-center gap-1 text-amber-500" aria-label="Оцінка: 5 з 5 зірок">
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                </div>
+                                <blockquote class="text-stone-700 text-sm sm:text-base leading-relaxed italic">
+                                    «Швидка доставка в термобоксі! Ніжний козячий сир з травами та ягідний конфітюр ідеально доповнили наш родинний вечір.»
+                                </blockquote>
+                            </div>
+                            <div class="flex items-center gap-4 pt-6 mt-6 border-t border-stone-100">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" 
+                                     alt="Аватар Андрія Кравченка" 
+                                     width="48" height="48" 
+                                     loading="lazy" 
+                                     class="w-12 h-12 rounded-full object-cover border-2 border-amber-500/20 shadow-sm">
+                                <div>
+                                    <h3 class="text-sm font-bold font-heading text-stone-900">Андрій Кравченко</h3>
+                                    <p class="text-xs text-stone-500">м. Одеса</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+
+                <!-- Елементи пагінації -->
+                <div class="swiper-pagination !bottom-0"></div>
+            </div>
+
+            <!-- Стрілки навігації -->
+            <button type="button" aria-label="Попередній відгук" class="reviews-prev-btn absolute top-1/2 -left-2 sm:-left-4 -translate-y-1/2 z-30 w-11 h-11 bg-white hover:bg-amber-600 hover:text-white border border-stone-200 text-stone-700 rounded-full flex items-center justify-center shadow-md transition cursor-pointer">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+            </button>
+            <button type="button" aria-label="Наступний відгук" class="reviews-next-btn absolute top-1/2 -right-2 sm:-right-4 -translate-y-1/2 z-30 w-11 h-11 bg-white hover:bg-amber-600 hover:text-white border border-stone-200 text-stone-700 rounded-full flex items-center justify-center shadow-md transition cursor-pointer">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+            </button>
+        </div>
+
+    </div>
+</section>
+   
+    
+     
+
+
+<!-- ========================================== -->
+<!-- 1. ФОРМА ЗВОРОТНОГО ЗВ'ЯЗКУ                -->
+<!-- ========================================== -->
+<form id="feedbackForm" class="w-full max-w-2xl mx-auto p-6 sm:p-8 bg-white border border-stone-200 rounded-2xl shadow-sm grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 text-left" novalidate>
+    
+    <!-- Поле: Ім'я -->
+    <div class="flex flex-col gap-1.5 col-span-1">
+        <label for="userName" class="text-sm font-semibold text-stone-800">
+            Ім'я <span class="text-red-500" aria-hidden="true">*</span>
+        </label>
+        <input 
+            type="text" 
+            id="userName" 
+            name="userName" 
+            required
+            aria-required="true"
+            aria-invalid="false"
+            aria-describedby="userNameError"
+            placeholder="Олександр"
+            autocomplete="name"
+            autocapitalize="words"
+            enterkeyhint="next"
+            class="w-full min-h-[48px] px-4 py-3 bg-white border border-stone-300 rounded-xl text-base sm:text-sm text-stone-900 placeholder:text-stone-400 hover:border-stone-400 focus:outline-none focus:border-amber-600 focus:ring-4 focus:ring-amber-500/15 transition-all duration-200"
+        />
+        <!-- Блок виводу помилки -->
+        <p id="userNameError" class="hidden text-xs font-semibold text-red-600 mt-1" aria-live="polite"></p>
+    </div>
+
+    <!-- Поле: Електронна пошта -->
+    <div class="flex flex-col gap-1.5 col-span-1">
+        <label for="userEmail" class="text-sm font-semibold text-stone-800">
+            Електронна пошта <span class="text-red-500" aria-hidden="true">*</span>
+        </label>
+        <input 
+            type="email" 
+            id="userEmail" 
+            name="userEmail" 
+            required
+            aria-required="true"
+            aria-invalid="false"
+            aria-describedby="userEmailError"
+            placeholder="name@domain.com"
+            autocomplete="email"
+            inputmode="email"
+            autocapitalize="off"
+            autocorrect="off"
+            enterkeyhint="next"
+            class="w-full min-h-[48px] px-4 py-3 bg-white border border-stone-300 rounded-xl text-base sm:text-sm text-stone-900 placeholder:text-stone-400 hover:border-stone-400 focus:outline-none focus:border-amber-600 focus:ring-4 focus:ring-amber-500/15 transition-all duration-200"
+        />
+        <!-- Блок виводу помилки -->
+        <p id="userEmailError" class="hidden text-xs font-semibold text-red-600 mt-1" aria-live="polite"></p>
+    </div>
+
+    <!-- Поле: Номер телефону -->
+    <div class="flex flex-col gap-1.5 col-span-1 md:col-span-2">
+        <label for="userPhone" class="text-sm font-semibold text-stone-800">
+            Номер телефону <span class="text-red-500" aria-hidden="true">*</span>
+        </label>
+        <input 
+            type="tel" 
+            id="userPhone" 
+            name="userPhone" 
+            required
+            aria-required="true"
+            aria-invalid="false"
+            aria-describedby="userPhoneError"
+            placeholder="+380 (99) 000-00-00"
+            autocomplete="tel"
+            inputmode="tel"
+            maxlength="13"
+            enterkeyhint="next"
+            class="w-full min-h-[48px] px-4 py-3 bg-white border border-stone-300 rounded-xl text-base sm:text-sm text-stone-900 placeholder:text-stone-400 hover:border-stone-400 focus:outline-none focus:border-amber-600 focus:ring-4 focus:ring-amber-500/15 transition-all duration-200"
+        />
+        <!-- Блок виводу помилки -->
+        <p id="userPhoneError" class="hidden text-xs font-semibold text-red-600 mt-1" aria-live="polite"></p>
+    </div>
+
+    <!-- Поле: Текст повідомлення -->
+    <div class="flex flex-col gap-1.5 col-span-1 md:col-span-2">
+        <label for="userMessage" class="text-sm font-semibold text-stone-800">
+            Текст повідомлення <span class="text-red-500" aria-hidden="true">*</span>
+        </label>
+        <textarea 
+            id="userMessage" 
+            name="userMessage" 
+            rows="4" 
+            required
+            aria-required="true"
+            aria-invalid="false"
+            aria-describedby="userMessageError"
+            placeholder="Введіть ваші запитання або коментар до замовлення..."
+            enterkeyhint="enter"
+            class="w-full p-4 bg-white border border-stone-300 rounded-xl text-base sm:text-sm text-stone-900 placeholder:text-stone-400 hover:border-stone-400 focus:outline-none focus:border-amber-600 focus:ring-4 focus:ring-amber-500/15 transition-all duration-200 resize-y"
+        ></textarea>
+        <!-- Блок виводу помилки -->
+        <p id="userMessageError" class="hidden text-xs font-semibold text-red-600 mt-1" aria-live="polite"></p>
+    </div>
+
+    <!-- Поле: Чекбокс згоди -->
+    <div class="flex flex-col gap-1.5 col-span-1 md:col-span-2">
+        <div class="flex items-start gap-3 min-h-[44px]">
+            <input 
+                type="checkbox" 
+                id="userConsent" 
+                name="userConsent" 
+                required
+                aria-required="true"
+                aria-invalid="false"
+                aria-describedby="userConsentError"
+                class="h-5 w-5 mt-0.5 rounded border-stone-300 text-amber-600 focus:ring-amber-500 focus:ring-offset-2 hover:border-stone-400 transition duration-200 cursor-pointer"
+            />
+            <span class="text-xs sm:text-sm text-stone-600 leading-relaxed select-none">
+                <label for="userConsent" class="cursor-pointer">Я погоджуюся з </label>
+                <a href="#privacy" class="text-stone-900 font-semibold underline hover:text-amber-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded">політикою конфіденційності</a>
+                <label for="userConsent" class="cursor-pointer"> та обробкою персональних даних.</label>
+                <span class="text-red-500" aria-hidden="true">*</span>
+            </span>
+        </div>
+        <!-- Блок виводу помилки -->
+        <p id="userConsentError" class="hidden text-xs font-semibold text-red-600 mt-1" aria-live="polite"></p>
+    </div>
+
+    <!-- Кнопка надсилання -->
+    <div class="col-span-1 md:col-span-2 mt-2">
+        <button 
+            type="submit" 
+            id="submitBtn"
+            class="w-full min-h-[48px] h-12 px-6 bg-amber-600 hover:bg-amber-700 active:bg-amber-800 text-white font-semibold text-base rounded-xl shadow-sm hover:shadow-md transition-all duration-200 focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-500/40 flex items-center justify-center cursor-pointer"
+        >
+            Надіслати
+        </button>
+    </div>
+</form>
+
+<!-- ========================================== -->
+<!-- 2. МОДАЛЬНЕ ВІКНО УСПІХУ                   -->
+<!-- ========================================== -->
+<div 
+    id="successModal" 
+    class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-stone-900/60 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    aria-describedby="modalDescription"
+>
+    <div 
+        id="modalCard"
+        class="relative w-full max-w-md bg-white rounded-2xl p-6 sm:p-8 shadow-2xl border border-stone-100 text-center transform scale-95 transition-all duration-300"
+    >
+        <div class="mx-auto flex items-center justify-center h-14 w-14 rounded-full bg-emerald-100 text-emerald-600 mb-5" aria-hidden="true">
+            <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
+        </div>
+
+        <h3 id="modalTitle" class="text-xl font-bold text-stone-900">
+            Заявку успішно надіслано!
+        </h3>
+        <p id="modalDescription" class="mt-2 text-sm text-stone-600 leading-relaxed">
+            Дякуємо за ваше звернення. Наш менеджер зв'яжеться з вами найближчим часом.
+        </p>
+
+        <div class="mt-6">
+            <button 
+                type="button" 
+                id="closeModalBtn"
+                class="w-full min-h-[48px] px-6 py-3 bg-amber-600 hover:bg-amber-700 active:bg-amber-800 text-white font-semibold text-base rounded-xl shadow-sm focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-500/40 transition-all duration-200 cursor-pointer"
+            >
+                Закрити
+            </button>
+        </div>
+    </div>
+</div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-stone-400 py-8 border-t border-stone-800 text-center text-sm">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>© 2026 Крафторія. Усі права захищено. Автентичні крафтові сири та вина України.</p>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- 8. ACCESSIBLE SUCCESS MODAL DIALOG         -->
+    <!-- ========================================== -->
+    <div 
+        id="successModal" 
+        class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-stone-900/60 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+        aria-describedby="modalDescription"
+    >
+        <div 
+            id="modalCard"
+            class="relative w-full max-w-md bg-white rounded-2xl p-6 sm:p-8 shadow-2xl border border-stone-100 text-center transform scale-95 transition-all duration-300"
+        >
+            <div class="mx-auto flex items-center justify-center h-14 w-14 rounded-full bg-emerald-100 text-emerald-600 mb-5" aria-hidden="true">
+                <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                </svg>
+            </div>
+
+            <h3 id="modalTitle" class="text-xl font-bold text-stone-900">
+                Заявку успішно надіслано!
+            </h3>
+            <p id="modalDescription" class="mt-2 text-sm text-stone-600 leading-relaxed">
+                Дякуємо за ваше звернення. Наш менеджер зв'яжеться з вами найближчим часом.
+            </p>
+
+            <div class="mt-6">
+                <button 
+                    type="button" 
+                    id="closeModalBtn"
+                    class="w-full min-h-[48px] px-6 py-3 bg-amber-600 hover:bg-amber-700 active:bg-amber-800 text-white font-semibold text-base rounded-xl shadow-sm focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-500/40 transition-all duration-200 cursor-pointer"
+                >
+                    Закрити
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Підключення зовнішнього JS або вбудованого скрипта -->
+    
+  
+        
+       <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+       <script src="js/validation.js"></script>
+       <script src="js/main.js"></script>
+   
+   
+</body>
+</html>
+
+    
+

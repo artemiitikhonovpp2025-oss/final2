@@ -1,0 +1,101 @@
+/* 1. Імпорт шрифтів з Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+/* 2. Кастомні CSS Змінні (Брендова палітра) */
+:root {
+  --color-brand-primary: #4A0E4E;   /* Глибокий сливовий */
+  --color-brand-accent: #FF6B35;    /* Теплий бурштиновий / помаранчевий */
+  --color-brand-dark: #2A082E;      /* Темно-сливовий фоновий */
+  --color-brand-border: #E2E8F0;    /* Нейтральний сірий кант */
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* 3. Глобальні налаштування плавного скролу та шрифтів */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+}
+
+/* 4. Клас приховання для скрінрідерів (Accessibility sr-only) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.sr-only:focus,
+.focus\:not-sr-only:focus {
+  position: absolute;
+  width: auto;
+  height: auto;
+  padding: 0.625rem 1rem;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
+
+/* 5. Налаштування видимості клавіатурного фокусу (WCAG Focus Ring) */
+:focus-visible {
+  outline: 2px solid #D97706 !important;
+  outline-offset: 2px !important;
+}
+
+/* 6. Кастомний вигляд змішаного скролбару (опційно для преміального дизайну) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F5F4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6D3D1;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A8A29E;
+}
+
+/* 7. Анімації та оптимізація модального вікна */
+.backdrop-blur-sm {
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #fbf6f3;
+}
+
+
+/* Кастомізація булетів Swiper під брендову палітру */
+.reviews-swiper .swiper-pagination-bullet {
+    background-color: #A8A29E;
+    opacity: 0.5;
+    transition: all 0.3s ease;
+}
+
+.reviews-swiper .swiper-pagination-bullet-active {
+    background-color: #D97706 !important; /* amber-600 */
+    opacity: 1;
+    width: 24px;
+    border-radius: 9999px;
+}
